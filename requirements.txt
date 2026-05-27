@@ -1,0 +1,2 @@
+rich        # colored terminal output
+matplotlib  # charts (optional)
